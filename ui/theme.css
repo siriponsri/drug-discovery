@@ -1,5 +1,10 @@
 .manual-link{display:inline-flex;align-items:center;min-height:44px;color:var(--link);font-weight:600;text-underline-offset:5px}
-@media(max-width:455px){header .manual-link{order:4}header #account:not(:empty){width:auto;flex:1;gap:6px}header #account span{font-size:16px}}
+@media(max-width:540px){
+ header .manual-link{order:4}
+ header #account:not(:empty){flex:1 0 calc(100% - 78px);gap:6px}
+ header #account span{font-size:16px}
+ header #account button{white-space:nowrap}
+}
 :root{color-scheme:light;--base:#707bc6;--sage:#dcddca;--leaf:#94ba53;--clay:#d7b29c;--straw:#c6bb70;--navy:#182230;--ink:#202637;--soft:#4a556a;--mist:#f8f9fb;--panel:#fff;--line:#ced3df;--link:#46529c;--teal:#515eaa;--mint:#e1bdab;--tint:#e9ecfb;--focus:#894420;--field:#778195;--night:#141c29}
 :root[data-theme=dark]{color-scheme:dark;--mist:#11161e;--navy:#f6f7fb;--ink:#eef2fa;--soft:#bcc8db;--line:#445065;--panel:#1c2634;--link:#bdc6ff;--teal:#aebaff;--tint:#2c3653;--focus:#f2c395;--field:#8192ab;--danger:#ffb3ac;--night:#10151e}
 header{color:var(--ink);background:var(--mist);border-bottom:1px solid var(--line);padding-block:18px}

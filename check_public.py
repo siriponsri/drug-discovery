@@ -23,6 +23,10 @@ def screen(page,label,all_sizes=True):
         page.evaluate("window.scrollTo(0,0)")
         metrics=page.evaluate("""() => ({overflow:document.documentElement.scrollWidth-innerWidth,
           clipped:[...document.querySelectorAll('button,select,h1,h2,h3,p,summary,a,dd')].filter(x=>x.clientWidth && getComputedStyle(x).clipPath==='none' && x.scrollWidth>x.clientWidth+2).map(x=>x.innerText.slice(0,50))})""")
+        header=page.locator('header')
+        metrics['headerHeight']=header.bounding_box()['height']
+        assert metrics['headerHeight']<=155, (label,w,metrics)
+        assert not header.locator('button').evaluate_all('buttons=>buttons.some(b=>b.offsetHeight>54)'), (label,w)
         checks.append(dict(label=label,width=w,**metrics))
         if metrics['overflow'] or metrics['clipped']: print('Check layout',checks[-1])
         page.screenshot(path=out/f'{label}-{w}.png',animations='disabled')
@@ -83,6 +87,9 @@ def exercise(browser):
     assert page.locator('textarea:not([readonly])').count()==0
     print('PASS guide, keyboard, evidence, Hold, changed-plan refusal, worker')
     screen(page,'workspace')
+    click('#lang')
+    screen(page,'workspace-th')
+    click('#lang')
     click('#profile .primary')
     click('#profile .primary')
     click('#profile .primary')
