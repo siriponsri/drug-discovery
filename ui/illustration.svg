@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 456" stroke="#172332" stroke-width="5.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<title>Researcher moving a marker on a decision board</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#piece{animation:place .95s cubic-bezier(.22,.64,.31,1) both}
+#arm{transform-origin:305px 226px;animation:lower .7s ease-out both}
+@keyframes place{0%,40%{transform:translate(-15px,-57px)}100%{transform:translate(0,0)}}
+@keyframes lower{from{transform:rotate(-12deg)}to{transform:rotate(0)}}
+}
+</style>
+<path fill="#dcddca" stroke="none" d="M56 388Q14 273 120 176T367 71Q505 55 553 183T508 405Z"/>
+<g stroke-width="4">
+<path d="m505 88 8-27m7 36 24-13m-54-2-9-19"/>
+<circle cx="391" cy="95" r="10" fill="#c6bb70"/>
+<path d="m353 61 12-18 15 21Z" fill="#d7b29c"/>
+<path d="m450 47 13-13 13 13-13 13Z" fill="#94ba53"/>
+</g>
+<path fill="#fffdf8" d="m201 241 23-84-39-35 49-57 65 24 1 57 19 28-24 5q-7 38-46 30l-7 52Z"/>
+<path fill="#172332" d="M171 200q-33 1-29-30-36-3-25-36-35-28 2-52-10-39 32-37 4-34 43-24 33-30 55 0 43-12 45 23 39 14 14 44-9 16-39 4-13 37-53 20l-3 32-13 20-3 29q-3 18-26 7Z"/>
+<path d="M156 85q6-19 27-12m32-20q15-16 29 4m-107 67q-4-13 10-18" stroke="#fffdf8" stroke-width="4"/>
+<path d="M220 145q-22-26-36-5-14 27 21 34" fill="#fffdf8"/>
+<path d="M197 145q8-2 11 9m58 29q8 7 20 1" stroke-width="4"/>
+<g stroke-width="4.8"><circle cx="271" cy="140" r="25"/><path d="m246 138-33-4m84 4 13-1m-7-21q22-3 24 16 2 18-16 22"/><circle cx="279" cy="140" r="4" fill="#172332"/></g>
+<path d="M188 201q36 33 64 24l9 32-56-4-24-32Z" fill="#c6bb70"/>
+<path d="M62 400q6-151 113-185l75 37q55 27 87 101l-50 52Z" fill="#707bc6"/>
+<g id="arm">
+<path d="M272 253q29-77 104-106l44-28q22-15 41-2l36 31q16 18-2 24-4 2-12-2l-26-19-17 12q-7 8-1 22 7 14-6 17-23-6-24-29l-81 98Z" fill="#fffdf8"/>
+<path d="M465 159q13 13 10 28-3 10-13 7l-9-16-13-15" fill="#fffdf8"/>
+<path d="M244 250q17-50 102-95l33 66-68 85" fill="#707bc6"/>
+<path d="m338 164 29 64"/>
+</g>
+<path d="m234 369 93-65 260 30-86 85-273-25Z" fill="#d7b29c"/>
+<path d="m228 374 99-83 260 30-86 81Z" fill="#fffdf8"/>
+<g stroke-width="3"><path d="m316 382 99-80m-10 90 94-80m-219 19 260 31" stroke="#6878b4"/></g>
+<path d="m513 309 25-48 25 48q-20 16-50 0Z" fill="#c6bb70"/>
+<path d="m325 298 24-12 23 9v30l-25 12-22-10Z" fill="#94ba53"/><path d="m326 298 22 10 24-13m-24 13v27" stroke-width="3.5"/>
+<g id="piece"><path fill="#707bc6" d="M430 286q9-26 7-44h21q0 24 11 44l9 8q-7 20-58 5Z"/><circle cx="448" cy="229" r="21" fill="#707bc6"/></g>
+<path fill="#fffdf8" d="m206 368 94-11q30-34 48-26 12 4-4 19l47-2q12 3 5 14l-17 5q14 6 4 17-23 18-68 11l-88 14Z"/>
+<path d="m348 370 31-3m-25 17 25-3" stroke-width="4"/>
+<path fill="#707bc6" d="M82 308q-50 112 36 116l128-9-6-69-73 3q10-36 22-56"/>
+<path d="m223 349 6 67m-63-67-19 5"/>
+<path d="M35 426h566"/>
+</svg>
