@@ -126,7 +126,8 @@ def exercise(browser):
         probe.wait_for_selector('[data-action=submit]')
         probe.evaluate("() => {window.Worker=class extends Worker {postMessage() {}}}")
         probe.click('[data-action=submit]')
-        probe.wait_for_function("JSON.parse(sessionStorage.getItem('portfolio-visitor-sandbox-v1')).plans.at(-1).state==='Running'")
+        expect(probe.locator('main [role=status]')).to_have_text('Running')
+        assert probe.evaluate("JSON.parse(sessionStorage.getItem('portfolio-visitor-sandbox-v1')).plans.at(-1).state")=='Running'
         if case=='cancel':
             probe.click('[data-action=cancel]')
             expect(probe.locator('main')).to_contain_text('Worker stopped')
